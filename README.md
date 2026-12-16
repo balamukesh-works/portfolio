@@ -1,59 +1,40 @@
-# Bala Mukesh T | Data Analyst Portfolio
+# Bala Mukesh T — Data Analyst Portfolio
 
-Welcome to my personal portfolio repository! This project showcases my technical skills, practical projects, certifications, and continuous learning journey as an aspiring Data Analyst.
+A responsive, single-page portfolio built with HTML, CSS and vanilla JavaScript. The site uses a consistent dark theme, a larger straight profile photograph, tighter section spacing, and includes the supplied resume.
 
-🌐 **Live Portfolio:** [Visit My Website](https://balamukesh-works.github.io/portfolio/)
+## Files
 
-## 👨‍💻 About Me
+- `index.html` — page content and structure
+- `style.css` — dark visual theme, layout and responsive styling
+- `script.js` — mobile navigation, active navigation state and footer year
+- `profile.jpg` — supplied profile photograph
+- `resume.main.pdf` — supplied resume
 
-I am an aspiring Data Analyst interested in working with data, identifying meaningful patterns, and generating insights that support better decision-making.
+## Sections
 
-I continuously develop my technical knowledge through hands-on projects and practical learning.
+- Home and profile introduction
+- About
+- Technical skills
+- Projects: Airline Operational Intelligence & Flight Delay Analytics; HR Workforce Intelligence & Attrition Analytics (both presented with key findings and metrics)
+- Professional experience
+- Courses and certifications
+- Education
+- Contact
 
-## 🛠️ Technical Skills
+## Run locally
 
-- **Databases:** MySQL, PostgreSQL, SQL Server (T-SQL)
-- **Programming:** Python
-- **Libraries:** Pandas, NumPy
-- **Tools:** MySQL Workbench, SQL Server Management Studio, Excel
-- **Web Technologies:** HTML, CSS, JavaScript
+1. Extract the ZIP.
+2. Keep all five files in the same folder.
+3. Open `index.html` in a browser.
 
-## 📊 Featured Projects
+Google Fonts and Font Awesome are loaded from CDNs, so an internet connection is required for the selected fonts and icons. No framework or build process is required.
 
-### 1. HR Workforce Intelligence & Attrition Analytics
-- Developed a SQL-based analytics project using MySQL.
-- Explored employee demographics, workforce distribution, and attrition patterns.
-- Used joins, subqueries, CTEs, aggregate functions, and window functions to perform analysis.
-- Focused on deriving meaningful workforce insights.
+## Publish with GitHub Pages
 
-### 2. Online Complaint Registration System
-- Developed a web-based complaint registration system.
-- Used HTML, CSS, and JavaScript.
-- Focused on user interaction and front-end functionality.
+Upload the contents of this folder to the root of your GitHub Pages repository. Keep `index.html`, `style.css`, `script.js`, `profile.jpg` and `resume.main.pdf` together.
 
-## 🎓 Certifications
+## Before publishing
 
-- Python Full Stack – Izeon
-- Data Science and Analytics with AI – QSpiders
-- Internet of Things (IoT) – Naandi Foundation
-
-## 📁 Repository Structure
-
-```text
-portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## 🌐 Connect With Me
-
-- **Portfolio:** [balamukesh-works.github.io/portfolio](https://balamukesh-works.github.io/portfolio/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/bala-mukesh-1ba727404/)
-- **GitHub:** [balamukesh-works](https://github.com/balamukesh-works)
-
----
-
-⭐ Thank you for visiting my repository! I'm continuously learning, building projects, and improving my analytical skills.
+- Confirm your email, phone number and social profile links.
+- Check that the GitHub repository links open correctly.
+- Confirm that the resume and profile photograph display correctly.

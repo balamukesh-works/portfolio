@@ -1,586 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bala Mukesh T - Aspiring Data Analyst">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bala Mukesh T — Aspiring Data Analyst. Explore data analytics projects, technical skills and certifications.">
+  <meta name="theme-color" content="#101827">
+  <title>Bala Mukesh T | Data Analyst Portfolio</title>
 
-    <title>Bala Mukesh T | Aspiring Data Analyst</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <main class="portfolio-page">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-        <header class="navbar">
-    
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Bala Mukesh home">
+        <span class="brand-mark">BM</span>
+        <span>Bala Mukesh<span class="brand-dot">.</span></span>
+      </a>
 
-            <nav class="nav-links">
-                <a class="active" href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-                <a href="Resume.main.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-            </nav>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <i class="fa-solid fa-bars"></i>
+      </button>
 
-            <a class="connect-button" href="#contact">
-                Let's Connect <i class="fa-solid fa-arrow-right"></i>
-            </a>
-        </header>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+      </nav>
 
-        <section class="home-section" id="home">
-            <div class="hero-content">
-                <p class="greeting">Hello, I'm <span>👋</span></p>
+      <a class="button button-dark nav-cta" href="#contact">Let's connect <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </header>
 
-                <h1>Bala <span>Mukesh T</span></h1>
-
-                <p class="hero-role">Aspiring Data Analyst</p>
-
-                <p class="hero-description">
-                    Turning data into meaningful insights.
-                </p>
-
-               
-            </div>
-
-            <div class="profile-area">
-                <div class="profile-ring ring-one"></div>
-                <div class="profile-ring ring-two"></div>
-
-                <div class="profile-card">
-                   <img src="profile.jpg" alt="Bala Mukesh T">
-                </div>
-
-                
-
-            </div>
-        </section>
-
-        <section class="home-about" id="about">
-            <div class="about-heading">
-                <p>ABOUT ME</p>
-                <h2>Getting to <span>Know Me</span></h2>
-            </div>
-
-            <div class="about-layout">
-                <div class="about-copy">
-                    <span class="about-number">01</span>
-
-                    <h3>Aspiring Data Analyst with a curiosity for data.</h3>
-
-                  <p>
-    B.Sc. Computer Science graduate specializing in Artificial Intelligence,
-    aspiring to build a career in Data Analytics.
-</p>
-
-<p>
-    Proficient in SQL, Python, Pandas, NumPy, and Excel, with knowledge of
-    data cleaning, data preprocessing, exploratory data analysis, and
-    statistical analysis.
-</p>
-
-<p>
-    Familiar with Power BI, dashboard development, KPI reporting, and data
-    visualization using Matplotlib and Seaborn. Interested in applying
-    analytical and problem-solving skills to support data-driven business
-    decisions.
-</p>
-                        </div>
-                </div>
-            </div>
-        </section>
-
-
-
-    <!-- Technical Skills -->
-
-    <section class="skills-section" id="skills"></section>
-
-        <div class="skills-heading">
-
-            <p>MY EXPERTISE</p>
-
-            <h1>Technical <span>Skills</span></h1>
-
-            <p class="skills-intro">
-                Tools and technologies I use to explore data,
-                uncover insights, and support analytical decisions.
-            </p>
-
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1>Bala Mukesh <span>.T</span></h1>
+          <h2>Aspiring <span>Data Analyst</span></h2>
+          <p class="hero-text">I work with data to uncover patterns, understand business performance and turn analysis into meaningful insights.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="button button-outline" href="resume.main.pdf" target="_blank" rel="noopener noreferrer">View resume <i class="fa-regular fa-file-pdf"></i></a>
+          </div>
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/balamukesh-works" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/bala-mukesh-t-1ba727404/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B3Fd6QtCkQ1Gu9PX0n7fdkQ%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:balamukesh.3636@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+          </div>
         </div>
 
-
-        <div class="skills-grid">
-
-
-            <!-- SQL -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-solid fa-database"></i>
-                </div>
-
-                <h2>SQL</h2>
-
-                <p>
-                    Writing queries and working with relational
-                    databases to retrieve and analyze data.
-                </p>
-
-               <div class="skill-tags">
-                <span>MySQL</span>
-                <span>PostgreSQL</span>
-                <span>T-SQL (SSMS)</span>
-                <span>SQL Queries</span>
-                <span>Joins</span>
-                <span>Subqueries</span>
-                <span>CTEs</span>
-                <span>Window Functions</span>
-                <span>Aggregate Functions</span>
-                <span>Query Optimization</span>
-            </div>
-
-            </div>
-
-
-            <!-- Programming -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-brands fa-python"></i>
-                </div>
-
-                <h2>Programming</h2>
-
-                <p>
-                    Using Python and its libraries for
-                    data analysis and numerical operations.
-                </p>
-
-                <div class="skill-tags">
-                    <span>Python for Data Analysis</span>
-                    <span>Pandas</span>
-                    <span>NumPy</span>
-                </div>
-
-            </div>
-
-
-            <!-- Excel -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-solid fa-file-excel"></i>
-                </div>
-
-                <h2>Excel</h2>
-
-                <p>
-                    Organizing, cleaning, validating, and
-                    analyzing data using spreadsheet features.
-                </p>
-
-                <div class="skill-tags">
-                    <span>Pivot Tables</span>
-                    <span>VLOOKUP</span>
-                    <span>XLOOKUP</span>
-                    <span>Data Filtering</span>
-                    <span>Data Cleaning</span>
-                    <span>Data Validation</span>
-                    <span>Conditional Formatting</span>
-                </div>
-
-            </div>
-
-
-            <!-- Data Analysis -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                </div>
-
-                <h2>Data Analysis</h2>
-
-                <p>
-                    Preparing and exploring datasets to identify
-                    patterns and generate meaningful insights.
-                </p>
-
-                <div class="skill-tags">
-                    <span>Data Preprocessing</span>
-                    <span>Exploratory Data Analysis (EDA)</span>
-                    <span>Data Transformation</span>
-                    <span>Statistical Analysis</span>
-                </div>
-
-            </div>
-
-
-            <!-- Visualization -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-solid fa-chart-column"></i>
-                </div>
-
-                <h2>Visualization</h2>
-
-                <p>
-                    Creating visual representations and
-                    interactive dashboards to communicate insights.
-                </p>
-
-                <div class="skill-tags">
-                    <span>Matplotlib</span>
-                    <span>Seaborn</span>
-                    <span>Power BI</span>
-                    <span>DAX</span>
-                    <span>Power Query</span>
-                    <span>Interactive Dashboard Development</span>
-                </div>
-
-            </div>
-
-
-            <!-- Reporting -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-solid fa-file-lines"></i>
-                </div>
-
-                <h2>Reporting</h2>
-
-                <p>
-                    Presenting analytical findings through
-                    business reports and performance indicators.
-                </p>
-
-                <div class="skill-tags">
-                    <span>KPI Reporting</span>
-                    <span>MIS Reporting</span>
-                    <span>Business Intelligence</span>
-                    <span>Business Reporting</span>
-                </div>
-
-            </div>
-
-
-            <!-- Tools -->
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    <i class="fa-solid fa-laptop-code"></i>
-                </div>
-
-                <h2>Tools</h2>
-
-                <p>
-                    Tools and development environments used
-                    for database work, coding, and analysis.
-                </p>
-
-                <div class="skill-tags">
-                    <span>MySQL</span>
-                    <span>Git</span>
-                    <span>GitHub</span>
-                    <span>VS Code</span>
-                    <span>Jupyter Notebook</span>
-                </div>
-
-            </div>
-
-
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="photo-frame">
+            <img src="profile.jpg" alt="Portrait of Bala Mukesh T" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="photo-placeholder" aria-hidden="true"><span>BM</span><small>Add your profile.jpg</small></div>
+          </div>
+          <span class="visual-star star-one">✳</span>
+          <span class="visual-star star-two">✳</span>
         </div>
-
+      </div>
+      <div class="container hero-bottom">
+        <span>BASED IN INDIA</span>
+        <span class="hero-line"></span>
+        <span>DATA ANALYTICS · BUSINESS INSIGHTS</span>
+      </div>
     </section>
 
-<!-- Projects Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curious about data.<br><span>Focused on useful insights.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="lead">I am a B.Sc. Computer Science graduate specializing in Artificial Intelligence, aspiring to build a career in Data Analytics.</p>
+            <p>I work with SQL, Python, Pandas, NumPy and Excel, and have knowledge of data cleaning, preprocessing, exploratory data analysis and statistical analysis.</p>
+            <p>I am also familiar with Power BI, dashboard development, KPI reporting and data visualization using Matplotlib and Seaborn. I enjoy solving analytical problems and communicating findings in a clear, structured way.</p>
+          </div>
+          <div class="about-aside">
+            <div class="about-stat"><span class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></span><div><small>EDUCATION</small><strong>B.Sc. Computer Science</strong><span>Specialization in Artificial Intelligence</span></div></div>
+            <div class="about-stat"><span class="stat-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></span><div><small>AREA OF INTEREST</small><strong>Data Analytics</strong><span>Exploration, analysis and reporting</span></div></div>
+            <div class="about-stat"><span class="stat-icon"><i class="fa-solid fa-lightbulb"></i></span><div><small>WHAT I VALUE</small><strong>Clarity & problem-solving</strong><span>Turning complex information into clear findings</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="projects-section" id="projects"></section>
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">TOOLS & CAPABILITIES</p>
+          <h2>Technical <span>skills</span></h2>
+          <p class="section-intro">Technologies and analytical methods I use across my learning and project work.</p>
+        </div>
+                <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-database"></i></div><h3>SQL & Databases</h3><p>Querying relational databases and working with structured data.</p><div class="tags"><span>MySQL</span><span>PostgreSQL</span><span>SQL Server</span><span>T-SQL</span><span>PL/SQL</span><span>Query Optimization</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-brands fa-python"></i></div><h3>Python & Libraries</h3><p>Using Python tools and libraries for data preparation, analysis and visualization.</p><div class="tags"><span>Python for Data Analysis</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div><h3>Data Analysis</h3><p>Preparing, validating and examining data to identify meaningful patterns.</p><div class="tags"><span>Data Preprocessing</span><span>EDA</span><span>Data Transformation</span><span>Data Validation</span><span>Product Analysis</span><span>Trend Analysis</span><span>Statistical Analysis</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-gears"></i></div><h3>Data Engineering</h3><p>Supporting reliable data preparation, movement and management.</p><div class="tags"><span>Data Cleaning</span><span>ETL</span><span>Data Warehousing</span><span>Data Pipelines</span><span>Data Quality Management</span><span>Data Modelling</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-chart-column"></i></div><h3>Visualization & BI</h3><p>Communicating analysis through reports, dashboards and visual storytelling.</p><div class="tags"><span>Excel Pivot Tables</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Interactive Dashboard Development</span><span>KPI Reporting</span><span>MIS Reporting</span><span>Data Storytelling</span><span>Business Reporting</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Tools & Professional Skills</h3><p>Working with common development, database and reporting tools.</p><div class="tags"><span>MySQL Workbench</span><span>SQL Server Management Studio (SSMS)</span><span>VS Code</span><span>Jupyter Notebook</span><span>Requirement Gathering</span></div></article>
+        </div>
+      </div>
+    </section>
 
-    <div class="projects-heading">
-        <p>MY WORK</p>
-        <h1>Featured <span>Projects</span></h1>
-        <p class="projects-intro">
-            Practical projects demonstrating my skills in SQL analytics,
-            data analysis, and web development.
-        </p>
-    </div>
-
-    <div class="projects-container">
-
-        <!-- Project 1: HR Analytics -->
-
-        <div class="project-card">
-
-            <div class="project-top">
-                <div class="project-icon">
-                    <i class="fa-solid fa-chart-line"></i>
-                </div>
-
-                <span class="project-number">01</span>
-            </div>
-
-            <h2>HR Workforce Intelligence &amp; Attrition Analytics</h2>
-
-            <p class="project-type">SQL ANALYTICS PROJECT</p>
-
-            <div class="project-technologies">
-                <span>MySQL</span>
-                <span>SQL</span>
-                <span>MySQL Workbench</span>
-            </div>
-
-            <ul class="project-details">
-
-                <li>
-                    Analyzed 1,470 employee records across 35 attributes
-                    from the HR Analytics dataset, performing data profiling,
-                    NULL checks, duplicate detection, domain validation,
-                    and consistency checks.
-                </li>
-
-                <li>
-                    Designed a relational database structure with 2
-                    supporting tables and foreign key constraints,
-                    integrating employee hire and exit details through
-                    SQL JOINs.
-                </li>
-
-                <li>
-                    Executed workforce and attrition analysis using JOINs,
-                    CTEs, subqueries, aggregations, conditional logic,
-                    and window functions to identify patterns across
-                    departments, job roles, compensation, tenure,
-                    and employee satisfaction.
-                </li>
-
-                <li>
-                    Identified 237 employee exits (16.12%) attrition rate
-                    and evaluated department-level attrition, including
-                    Sales (20.63%), HR (19.05%), and R&amp;D (13.84%);
-                    developed reusable SQL views and stored procedures
-                    for structured analysis.
-                </li>
-
-            </ul>
-
-            <a
-                href="https://github.com/balamukesh-works/Hr-workforce-intelligence-attrition-analytics"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-            >
-                View on GitHub
-                <i class="fa-brands fa-github"></i>
-            </a>
-
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects that turn<br><span>questions into insights.</span></h2>
+          <p class="section-intro">Selected analytics projects demonstrating SQL, Python, data exploration and structured business problem-solving.</p>
         </div>
 
-
-        <!-- Project 2: Complaint Registration System -->
-
-        <div class="project-card">
-
-            <div class="project-top">
-                <div class="project-icon">
-                    <i class="fa-solid fa-file-circle-exclamation"></i>
-                </div>
-
-                <span class="project-number">02</span>
-            </div>
-
-            <h2>Online Complaint Registration System</h2>
-
-            <p class="project-type">WEB DEVELOPMENT PROJECT</p>
-
-            <div class="project-technologies">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-            </div>
-
-            <p class="project-description">
-                Developed a structured complaint form with input
-                validation and JavaScript-based keyword classification
-                to categorize and display complaints using DOM
-                manipulation and event handling. Tested multiple input
-                scenarios to ensure reliable validation and classification.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- Certifications Section -->
-
-<section class="certifications-section" id="certifications"></section>
-
-    <div class="certifications-heading">
-        <p>LEARNING JOURNEY</p>
-        <h1>Courses &amp; <span>Certifications</span></h1>
-        <p class="certifications-intro">
-            Continuous learning to build skills for a better tomorrow.
-        </p>
-    </div>
-
-    <div class="certifications-container">
-
-        <!-- QSpiders Certification -->
-
-        <div class="certification-card">
-
-            <div class="certification-brand">
-                <div class="brand-logo qspiders-logo">
-                    <span class="qspiders-symbol">Q</span>
-                    <span>Spiders</span>
-                </div>
-            </div>
-
-            <div class="certification-content">
-
-                <h2>Data Science and Analytics with AI — QSpiders</h2>
-
-                <div class="completion-badge">
-                    <i class="fa-solid fa-graduation-cap"></i>
-                    <span>Completed Training</span>
-                </div>
-
-                <p>
-                    Completed training in Python programming, SQL, MySQL,
-                    Pandas, and NumPy. Gained knowledge of data cleaning,
-                    data preprocessing, data manipulation, Exploratory Data
-                    Analysis (EDA), and data visualization using Matplotlib
-                    and Seaborn. Developed foundational skills in dataset
-                    analysis, pattern identification, data interpretation,
-                    and extracting meaningful business insights.
-                </p>
-
-            </div>
-
-            <div class="certification-icon">
-                <i class="fa-solid fa-award"></i>
-            </div>
-
-        </div>
-
-
-        <!-- Naandi Foundation Certification -->
-
-        <div class="certification-card">
-
-            <div class="certification-brand">
-                <div class="brand-logo naandi-logo">
-                    <i class="fa-solid fa-person-running"></i>
-                    <span>Naandi</span>
-                    <small>Foundation</small>
-                </div>
-            </div>
-
-            <div class="certification-content">
-
-                <h2>Internet of Things (IoT) — Naandi Foundation</h2>
-
-                <div class="completion-badge">
-                    <i class="fa-solid fa-graduation-cap"></i>
-                    <span>Completed Training</span>
-                </div>
-
-                <p>
-                    Completed training from October to December 2025,
-                    covering IoT fundamentals, connected devices, device
-                    communication, connectivity, and data exchange
-                    technologies.
-                </p>
-
-            </div>
-
-            <div class="certification-icon">
-                <i class="fa-solid fa-award"></i>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- Contact Section -->
-<section class="contact-section" id="contact">
-
-    <div class="contact-heading">
-        <h2>Let's Connect</h2>
-        <p>I'm open to new opportunities and professional connections.</p>
-    </div>
-
-    <div class="contact-container">
-
-        <div class="contact-item">
-            <i class="fas fa-envelope"></i>
+        <article class="project-card featured-project">
+          <div class="project-index">FEATURED ANALYTICS PROJECT <span>01 / 02</span></div>
+          <div class="project-content">
             <div>
-                <h3>Email</h3>
-                <a href="mailto:balamukesh.3636@gmail.com">
-                    balamukesh.3636@gmail.com
-                </a>
+              <div class="project-label"><i class="fa-solid fa-plane"></i> PYTHON · DATA ANALYTICS</div>
+              <h3>Airline Operational Intelligence & Flight Delay Analytics</h3>
+              <p class="project-summary">An analysis of U.S. domestic airline operations using Q1 2025 data, focused on flight delays, operational performance, aircraft delay propagation, cancellations and diversions.</p>
+              <div class="project-tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span></div>
             </div>
-        </div>
+            <div class="project-metrics">
+              <div><strong>1.64M+</strong><span>Flight records</span></div>
+              <div><strong>5,914</strong><span>Directional routes</span></div>
+              <div><strong>30,640</strong><span>Recorded cancellations</span></div>
+            </div>
+          </div>
+          <a class="text-link airline-project-link" href="https://github.com/balamukesh-works/Airline-Operational-Intelligence-And-Flight-Delay-Analytics" target="_blank" rel="noopener noreferrer">View complete project on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <p class="project-footnote">Dataset: U.S. Bureau of Transportation Statistics · January–March 2025</p>
+        </article>
 
-        <div class="contact-item">
-            <i class="fas fa-phone"></i>
+        <article class="project-card featured-project hr-featured-project">
+          <div class="project-index">SQL ANALYTICS PROJECT <span>02 / 02</span></div>
+          <div class="project-content">
             <div>
-                <h3>Phone</h3>
-                <a href="tel:7358505009">7358505009</a>
+              <div class="project-label"><i class="fa-solid fa-people-group"></i> SQL · WORKFORCE ANALYTICS</div>
+              <h3>HR Workforce Intelligence & Attrition Analytics</h3>
+              <p class="project-summary">An analysis of employee workforce data to understand attrition patterns across departments, job roles, compensation, tenure and employee satisfaction. The project uses SQL-based data profiling, validation and analytical queries to turn workforce records into actionable retention insights.</p>
+              <ul class="project-points">
+                <li>Reviewed employee records through data profiling, NULL and duplicate checks, and data validation.</li>
+                <li>Used JOINs, CTEs, subqueries, aggregations and window functions to examine workforce trends.</li>
+                <li>Developed business recommendations around department-level retention, compensation, satisfaction and employee engagement.</li>
+              </ul>
+              <div class="project-tags"><span>MySQL</span><span>SQL</span><span>MySQL Workbench</span></div>
             </div>
-        </div>
-
-        <div class="contact-item">
-            <i class="fab fa-linkedin"></i>
-            <div>
-                <h3>LinkedIn</h3>
-                <a href="https://www.linkedin.com/in/bala-mukesh-t-1ba727404/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BjFi5Q88%2FTHW%2BVt7EzWUcZw%3D%3D"
-                   target="_blank" rel="noopener noreferrer">
-                    View LinkedIn Profile
-                </a>
+            <div class="project-metrics">
+              <div><strong>1,470</strong><span>Employee records</span></div>
+              <div><strong>35</strong><span>Data attributes</span></div>
+              <div><strong>16.12%</strong><span>Overall attrition rate</span></div>
             </div>
-        </div>
+          </div>
+          <a class="text-link" href="https://github.com/balamukesh-works/Hr-workforce-intelligence-attrition-analytics" target="_blank" rel="noopener noreferrer">View complete project on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <p class="project-footnote">Key finding: 237 employee exits were identified across the analyzed workforce.</p>
+        </article>
+      </div>
+    </section>
 
-        <div class="contact-item">
-            <i class="fab fa-github"></i>
-            <div>
-                <h3>GitHub</h3>
-                <a href="https://github.com/balamukesh-works"
-                   target="_blank" rel="noopener noreferrer">
-                    View GitHub Profile
-                </a>
-            </div>
-        </div>
 
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
+          <h2>Experience that builds<br><span>practical skills.</span></h2>
+        </div>
+        <article class="timeline-card">
+          <div class="timeline-date">MAY 2025 – JUNE 2025</div>
+          <div class="timeline-content">
+            <p class="project-label"><i class="fa-solid fa-laptop-code"></i> INTERNSHIP</p>
+            <h3>Python Developer Intern</h3>
+            <h4>Izeon Innovative Pvt. Ltd. · T. Nagar, Chennai</h4>
+            <p>Worked on the Kinematics Calculator project, developing Python-based functionality and applying programming concepts to calculation-based problem-solving. Performed debugging and functional testing while strengthening logical reasoning and practical programming skills through project development.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">CONTINUOUS LEARNING</p>
+          <h2>Courses & <span>certifications</span></h2>
+          <p class="section-intro">Training and learning experiences that support my technical foundation.</p>
+        </div>
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-symbol q-symbol">Q</div>
+            <div><p class="cert-provider">QSPIDERS</p><h3>Data Science and Analytics with AI</h3><p>Training covering Python, SQL, MySQL, Pandas, NumPy, data cleaning, preprocessing, exploratory data analysis and visualization with Matplotlib and Seaborn.</p><span class="cert-status"><i class="fa-solid fa-circle-check"></i> Completed training</span></div>
+          </article>
+          <article class="cert-card">
+            <div class="cert-symbol n-symbol"><i class="fa-solid fa-microchip"></i></div>
+            <div><p class="cert-provider">NAANDI FOUNDATION</p><h3>Internet of Things (IoT)</h3><p>Training completed from October to December 2025, covering IoT fundamentals, connected devices, device communication, connectivity and data exchange technologies.</p><span class="cert-status"><i class="fa-solid fa-circle-check"></i> Completed training · Oct–Dec 2025</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">ACADEMIC BACKGROUND</p>
+          <h2>Education & <span>foundation</span></h2>
+        </div>
+        <article class="education-card">
+          <div class="education-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <p class="cert-provider">2023 – 2026</p>
+            <h3>B.Sc. Computer Science with Artificial Intelligence</h3>
+            <p>A.M. Jain College · Meenambakkam, Chennai</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">HAVE A ROLE OR PROJECT IN MIND?</p>
+          <h2>Let's start a <span>conversation.</span></h2>
+          <p class="contact-copy">I'm open to professional connections and opportunities to grow in the field of data analytics.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:balamukesh.3636@gmail.com"><i class="fa-regular fa-envelope"></i><span><small>EMAIL</small>balamukesh.3636@gmail.com</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="tel:7358505009"><i class="fa-solid fa-phone"></i><span><small>PHONE</small>7358505009</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://www.linkedin.com/in/bala-mukesh-t-1ba727404/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B3Fd6QtCkQ1Gu9PX0n7fdkQ%3D%3D" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i><span><small>LINKEDIN</small>Connect with me</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/balamukesh-works" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><span><small>GITHUB</small>Explore my repositories</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">BM</span><span>Bala Mukesh<span class="brand-dot">.</span></span></a>
+      <p>Designed with clarity. Built around data.</p>
+      <span>© <span id="year"></span> Bala Mukesh T</span>
     </div>
-
-    <div class="contact-footer">
-        <div class="contact-divider"></div>
-        <h3>Let's Build Something Great Together.</h3>
-        <p>Turning ideas into meaningful results through data and technology.</p>
-    </div>
-
-</section>
+  </footer>
+</body>
+</html>
